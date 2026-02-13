@@ -1,0 +1,252 @@
+[
+  {
+    "question": "If you are writing code and your computer starts smoking,\nwhat should you check first?",
+    "options": [
+      "Check if you have an infinite loop creating too much friction.",
+      "Check if your 'Fire' class is properly encapsulated.",
+      "Unplug the computer; Java cannot fix physical fire.",
+      "Update your JDK to version 'Extinguisher'."
+    ],
+    "correctAnswer": "C"
+  },
+  {
+    "question": "What is the most common reason for a NullPointerException?",
+    "options": [
+      "A black hole inside your CPU.",
+      "Trying to use an object variable that hasn't been 'new'-ed yet.",
+      "The computer is tired and needs a nap.",
+      "You typed 'null' into the chat box."
+    ],
+    "correctAnswer": "B"
+  },
+  {
+    "question": "What is the value of 15 % 4?",
+    "options": [
+      "3.75",
+      "3",
+      "4",
+      "1"
+    ],
+    "correctAnswer": "B"
+  },
+  {
+    "question": "Which operator is used to compare two primitive boolean\nvalues for equality?",
+    "options": [
+      "=",
+      "equals()",
+      "==",
+      "is"
+    ],
+    "correctAnswer": "C"
+  },
+  {
+    "question": "What does the keyword 'void' mean in a method signature?",
+    "options": [
+      "The method takes no parameters.",
+      "The method returns no value.",
+      "The method is private.",
+      "The method is empty."
+    ],
+    "correctAnswer": "B"
+  },
+  {
+    "question": "If 'boolean x = true;' and 'boolean y = false;',\nwhat is the result of (x && !y)?",
+    "options": [
+      "true",
+      "false",
+      "null",
+      "Error"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "question": "Which of the following is the correct syntax to declare\nan ArrayList of integers?",
+    "options": [
+      "ArrayList list = new ArrayList();",
+      "ArrayList<int> list = new ArrayList<int>();",
+      "ArrayList<Integer> list = new ArrayList<Integer>();",
+      "List list = new int[];"
+    ],
+    "correctAnswer": "C"
+  },
+  {
+    "question": "A car dealership needs a program to store information about the cars for sale.\nFor each car, they want to keep track of the following information: number of doors\n(2 or 4), whether the car has air conditioning, and its average number of miles\nper gallon. Which of the following is the best object-oriented program design?",
+    "options": [
+      "Use one class, Car, with three instance variables:\nint numDoors, boolean hasAir, and double milesPerGallon.",
+      "Use four unrelated classes: Car, Doors, AirConditioning,\nand MilesPerGallon",
+      "Use a class Car with three subclasses: Doors, AirConditioning,\nand MilesPerGallon.",
+      "Use a class Car, with a subclass Doors, with a subclass\nAirConditioning, with a subclass MilesPerGallon"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "question": "Mr Ryan is making a survey to find out data from users who use his\nStudent Grades and Organization app for more than 200 hours a year.\nWhat could be some problems with how he is choosing to survey?",
+    "options": [
+      "The data may be biased because developers hacked it",
+      "The data is only asking fans of the app and won't get any\nconstructive feedback.",
+      "The survey violates FERPA because it asks students.",
+      "The survey is not mandatory so nobody will fill it out."
+    ],
+    "correctAnswer": "B"
+  },
+  {
+    "question": "Consider the code: for(int i = 0; i < 10; i += 2) { System.out.print(i + \" \"); }\nWhat is the output?",
+    "options": [
+      "0 1 2 3 4 5 6 7 8 9",
+      "2 4 6 8 10",
+      "0 2 4 6 8",
+      "0 2 4 6 8 10"
+    ],
+    "correctAnswer": "C"
+  },
+  {
+    "question": "What is the result of the following String concatenation?\nString s = \"5\" + 3 + 2;",
+    "options": [
+      "\"10\"",
+      "\"55\"",
+      "\"532\"",
+      "\"82\""
+    ],
+    "correctAnswer": "C"
+  },
+  {
+    "question": "Given: int[] arr = {1, 2, 3, 4, 5};.\nWhich code correctly changes the 3 to a 10?",
+    "options": [
+      "arr[2] = 10;",
+      "arr[3] = 10;",
+      "arr.get(2) = 10;",
+      "arr[10] = 3;"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "question": "Which of the following is true about a 'static' method?",
+    "options": [
+      "It can access non-static instance variables.",
+      "It belongs to the class rather than an object instance.",
+      "It must be private.",
+      "It cannot be called from the main method."
+    ],
+    "correctAnswer": "B"
+  },
+  {
+    "question": "What is the output of: System.out.println(10 / 4);?",
+    "options": [
+      "2.5",
+      "2",
+      "3",
+      "2.0"
+    ],
+    "correctAnswer": "B"
+  },
+  {
+    "question": "A 2D array 'int[][] mat = new int[3][4];' is created.\nHow many elements are in mat[0]?",
+    "options": [
+      "3",
+      "4",
+      "12",
+      "7"
+    ],
+    "correctAnswer": "B"
+  },
+  {
+    "question": "Consider the following code snippet:\nString s1 = new String(\"Hi\"); String s2 = new String(\"Hi\");\nboolean b = (s1 == s2);. What is the value of b?",
+    "options": [
+      "true",
+      "false",
+      "null",
+      "Error"
+    ],
+    "correctAnswer": "B"
+  },
+  {
+    "question": "Consider the following declarations.\npublic interface Shape\n{\nint isLargerThan(Shape other);\n// Other methods not shown\n}\npublic class Circle implements Shape\n{\n// Other methods not shown\n}\nWhich of the following method headings of isLargerThan can be added to the\ndeclaration of the Circle class so that it will satisfy the Shape interface?\nI. public int isLargerThan(Shape other)\nII. public int isLargerThan(Circle other)\nIII. public boolean isLargerThan(Object other)",
+    "options": [
+      "I Only",
+      "II Only",
+      "III Only",
+      "I and II Only"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "question": "Ms Ormes is making a new program that tracks a user score in a game.\nShe has and ArrayList that contains the raw data of all of the scores\nfrom all the players. She wants to have the leaderboard printed out with\nthe names and scores of the players in order (in the ArrayList UserScores).\nHow should she output it?",
+    "options": [
+      "She should just use System.out.print(UserScores)",
+      "She should sort the user scores array and then use\nSystem.out.print(); to output it.",
+      "She should sort the array then use a for each loop to print them",
+      "She should use a for each loop to print them."
+    ],
+    "correctAnswer": "C"
+  },
+  {
+    "question": "Which of the following correctly describes the relationship\nbetween a Superclass and a Subclass?",
+    "options": [
+      "A subclass inherits all private instance variables and\ncan access them directly.",
+      "A subclass inherits public methods and can provide its\nown implementation (overriding).",
+      "A superclass inherits methods from its subclass.",
+      "A subclass can only have one constructor, which must\nmatch the superclass."
+    ],
+    "correctAnswer": "B"
+  },
+  {
+    "question": "A method 'findMax' is intended to return the largest value in an array.\nWhat should it return if the array is empty, according to standard\nAP CSA practices?",
+    "options": [
+      "0",
+      "Integer.MAX_VALUE",
+      "Integer.MIN_VALUE",
+      "It depends on the preconditions, usually the array\nmust not be empty."
+    ],
+    "correctAnswer": "D"
+  },
+  {
+    "question": "De Morgan's Law states that !(A && B) is equivalent to\nwhich of the following?",
+    "options": [
+      "!A && !B",
+      "!A || !B",
+      "A || B",
+      "!A && B"
+    ],
+    "correctAnswer": "B"
+  },
+  {
+    "question": "Which of the following search algorithms requires the data\nto be sorted to work correctly?",
+    "options": [
+      "Sequential Search",
+      "Selection Search",
+      "Binary Search",
+      "Merge Search"
+    ],
+    "correctAnswer": "C"
+  },
+  {
+    "question": "Consider: public int recur(int n) { if (n <= 0) return 1;\nreturn n * recur(n - 2); }. What is returned by recur(5)?",
+    "options": [
+      "120",
+      "15",
+      "8",
+      "1"
+    ],
+    "correctAnswer": "B"
+  },
+  {
+    "question": "What is the order of elements in an array after the third pass of\na Selection Sort (ascending order)? Original: [8, 3, 9, 2, 5]",
+    "options": [
+      "[2, 3, 5, 8, 9]",
+      "[2, 3, 9, 8, 5]",
+      "[3, 8, 2, 5, 9]",
+      "[2, 3, 5, 9, 8]"
+    ],
+    "correctAnswer": "D"
+  },
+  {
+    "question": "What is the result of the following recursive method call?\npublic int mystery(int x) { if (x == 0) return 0;\nreturn x + mystery(x / 2); } Call: mystery(10)",
+    "options": [
+      "18",
+      "15",
+      "10",
+      "20"
+    ],
+    "correctAnswer": "A"
+  }
+]
